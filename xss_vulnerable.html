@@ -1,0 +1,18 @@
+<!-- VULNERABLE VERSION - XSS -->
+<html>
+<body>
+  <h2>Rubuta Comment:</h2>
+  <input id="comment" placeholder="Rubuta anan...">
+  <button onclick="show()">Aika</button>
+  <div id="output"></div>
+
+  <script>
+    function show() {
+      let userInput = document.getElementById("comment").value;
+      // KUSKURE: Muna saka maganar user kai tsaye a shafi
+      // ba tare da mun tsabtace ta ba
+      document.getElementById("output").innerHTML = userInput;
+    }
+  </script>
+</body>
+</html>
