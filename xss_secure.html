@@ -1,0 +1,18 @@
+<!-- SECURE VERSION - An gyara XSS -->
+<html>
+<body>
+  <h2>Rubuta Comment:</h2>
+  <input id="comment" placeholder="Rubuta anan...">
+  <button onclick="show()">Aika</button>
+  <div id="output"></div>
+
+  <script>
+    function show() {
+      let userInput = document.getElementById("comment").value;
+      // GYARA: Mun yi amfani da textContent
+      // Yanzu ko barawo ya rubuta <script>, zai fito a matsayin rubutu kawai
+      document.getElementById("output").textContent = userInput;
+    }
+  </script>
+</body>
+</html>
