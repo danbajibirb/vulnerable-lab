@@ -1,20 +1,19 @@
 # 🛡️ Vulnerable Lab - Ethical Hacking Practice
 
-Wannan project nawa ne don koyon Ethical Hacking. Na gina raunuka da gangan, sannan na gyara su don in fahimci yadda ake kare website.
+Hi, I'm Ibrahim. This is my personal lab where I learn how hackers attack websites and how to defend them.
 
-## 📁 Menene a ciki?
+## 📚 What I Learned
 
-### 1. SQL Injection
-- `vulnerable.py` - Mai rauni, barawo zai iya shiga ba tare da password ba
-- `secure.py` - An gyara da Parameterized Query (`?`)
+### Lesson 1: SQL Injection
+- `vulnerable.py` - A login page that hackers can break into
+- `secure.py` - The same login page, but fixed and secure
 
-### 2. XSS (Cross-Site Scripting)
-- `xss_vulnerable.html` - Mai rauni, yana amfani da `innerHTML`
-- `xss_secure.html` - An gyara da `textContent`
+### Lesson 2: Cross-Site Scripting (XSS)
+- `xss_vulnerable.html` - A website that allows hackers to run bad code
+- `xss_secure.html` - The fixed version that blocks hackers
 
-## ⚠️ Gargadi
-Wannan don koyo ne kawai. Kada ka yi amfani da wannan don cutar da kowa.
+## ⚠️ Disclaimer
+This project is for EDUCATIONAL PURPOSES ONLY. I created this to learn how to protect websites, not to harm them.
 
-## 👨‍💻 Wanda ya yi
-**Ibrahim Adamu** - Ethical Hacker a koyo
-Abuja, Nigeria
+## 👨‍💻 Author
+Ibrahim Adamu - Aspiring Ethical Hacker from Nigeria
